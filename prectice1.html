@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title><script>
+function disply(){
+    let obj=document.getElementById("demo");
+    obj.style.width="300px";
+    obj.style.height="300px";
+    obj.style.border="2px solid red";
+    obj.style.borderRadius="50px";}
+
+
+function disply1(){
+    let obj=document.getElementById("demo");
+   obj.style.backgroundColor="yellow";}
+
+function disply2(){
+    let obj=document.getElementById("demo");
+    obj.innerHTML="Hello, World!";
+    obj.style.fontSize="30px";
+    obj.style.fontFamily="arial";
+    obj.style.color="red";
+    obj.style.textAlign="center";
+    obj.style.lineHeight="10px";}
+
+
+    </script>
+</head>
+<body>
+    <button onclick="disply()">click me..1</button>
+    <button onclick="disply1()">click me..1</button>
+    <button onclick="disply2()">click me..1</button>
+    <p id="demo"></p>
+</body>
+</html>
